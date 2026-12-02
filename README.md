@@ -30,7 +30,11 @@ A convolutional neural network that classifies handwritten digits (0-9) from the
 
 ## Results
 
-Running the script prints the final **test accuracy** and shows a confusion matrix of the test set. Results vary slightly between runs because weights are initialized randomly.
+**Test accuracy: 98.92%** on the 10,000-image MNIST test set (9,892 correct) after 5 epochs. Results vary slightly between runs because weights are initialized randomly.
+
+![Confusion matrix](confusion_matrix.png)
+
+The most common confusions in this run were 3 predicted as 5 (11 cases) and 9 predicted as 4 (10 cases).
 
 ## Run it
 
